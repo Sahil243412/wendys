@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Wendy's Place — Fresh home-cooked food, hearty breakfasts, bistro lunches, homemade cakes and desserts in Sunderland City Centre on Fawcett Street.">
+    <meta name="keywords"
+        content="Wendy's Place, café Sunderland, home-cooked food, breakfast Sunderland, bistro, homemade cakes, Fawcett Street">
+    <title>Wendy's Place | Fresh Home-Cooked Food in Sunderland</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Source+Sans+3:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="#home" class="nav-brand">Wendy's Place</a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#reviews" class="nav-link">Reviews</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><a href="#menu" class="nav-link btn-nav">See Menu</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 1. Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Fresh Home-Cooked<br>Food in Sunderland</h1>
+            <p class="hero-subtitle">Warm, satisfying meals in a friendly, welcoming space — your local café
+                destination.</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-primary">See Menu</a>
+                <a href="#contact" class="btn btn-secondary">Find Us</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. About Us -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Us</h2>
+            <p class="about-text">Welcome to Wendy's Place, a family-run café and bistro nestled in the heart of
+                Sunderland city centre. For years we've served fresh, home-cooked food made with care and quality
+                ingredients. Whether you're stopping by for a hearty breakfast, a relaxed lunch or an indulgent dessert,
+                our friendly team is here to make you feel at home.</p>
+            <div class="highlights-grid">
+                <div class="highlight-card">
+                    <span class="highlight-icon">☕</span>
+                    <h3>Traditional Breakfasts</h3>
+                </div>
+                <div class="highlight-card">
+                    <span class="highlight-icon">🥪</span>
+                    <h3>Fresh Sandwiches & Bistro Meals</h3>
+                </div>
+                <div class="highlight-card">
+                    <span class="highlight-icon">🍰</span>
+                    <h3>Homemade Cakes & Desserts</h3>
+                </div>
+                <div class="highlight-card">
+                    <span class="highlight-icon">🍽️</span>
+                    <h3>Daily Specials & Take-Away</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Menu Highlights -->
+    <section id="menu" class="menu-section">
+        <div class="container">
+            <h2 class="section-title">Menu Highlights</h2>
+            <div class="menu-grid">
+                <!-- Breakfast & Brunch -->
+                <div class="menu-category">
+                    <div class="category-header">
+                        <span class="category-icon">☀️</span>
+                        <h3>Breakfast & Brunch</h3>
+                    </div>
+                    <div class="menu-item"><span class="item-name">Full English Breakfast</span><span
+                            class="item-dots"></span><span class="item-price">£7.95</span></div>
+                    <div class="menu-item"><span class="item-name">Omelettes & Scrambles</span><span
+                            class="item-dots"></span><span class="item-price">£6.50</span></div>
+                    <div class="menu-item"><span class="item-name">Toasties & Paninis</span><span
+                            class="item-dots"></span><span class="item-price">£5.40</span></div>
+                </div>
+
+                <!-- Bistro Lunches -->
+                <div class="menu-category">
+                    <div class="category-header">
+                        <span class="category-icon">🍽️</span>
+                        <h3>Bistro Lunches</h3>
+                    </div>
+                    <div class="menu-item"><span class="item-name">Homemade Pie & Chips</span><span
+                            class="item-dots"></span><span class="item-price">£8.50</span></div>
+                    <div class="menu-item"><span class="item-name">Jacket Potatoes</span><span
+                            class="item-dots"></span><span class="item-price">£6.20</span></div>
+                    <div class="menu-item"><span class="item-name">Fresh Salads</span><span
+                            class="item-dots"></span><span class="item-price">£6.80</span></div>
+                    <div class="menu-item"><span class="item-name">Sandwiches & Wraps</span><span
+                            class="item-dots"></span><span class="item-price">£5.50</span></div>
+                </div>
+
+                <!-- Sweet Treats -->
+                <div class="menu-category">
+                    <div class="category-header">
+                        <span class="category-icon">🍰</span>
+                        <h3>Sweet Treats</h3>
+                    </div>
+                    <div class="menu-item"><span class="item-name">Cakes & Pastries</span><span
+                            class="item-dots"></span><span class="item-price">£3.50</span></div>
+                    <div class="menu-item"><span class="item-name">Ice Cream & Sundaes</span><span
+                            class="item-dots"></span><span class="item-price">£4.20</span></div>
+                </div>
+
+                <!-- Drinks -->
+                <div class="menu-category">
+                    <div class="category-header">
+                        <span class="category-icon">☕</span>
+                        <h3>Drinks</h3>
+                    </div>
+                    <div class="menu-item"><span class="item-name">Coffee & Tea</span><span
+                            class="item-dots"></span><span class="item-price">from £2.50</span></div>
+                    <div class="menu-item"><span class="item-name">Soft Drinks</span><span
+                            class="item-dots"></span><span class="item-price">from £1.80</span></div>
+                    <div class="menu-item"><span class="item-name">Wine & Beer</span><span
+                            class="item-dots"></span><span class="item-price">from £3.50</span></div>
+                </div>
+            </div>
+            <p class="menu-note">Menu changes seasonally and daily — ask in café for full options.</p>
+        </div>
+    </section>
+
+    <!-- 4. Why Choose Us -->
+    <section id="why" class="why-choose">
+        <div class="container">
+            <h2 class="section-title">Why Choose Wendy's Place</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <span class="feature-icon">🍽️</span>
+                    <h3>Hearty Home-Cooked Meals</h3>
+                    <p>Made fresh with quality ingredients, just like home.</p>
+                </div>
+                <div class="feature-card">
+                    <span class="feature-icon">🍰</span>
+                    <h3>Delicious Desserts & Treats</h3>
+                    <p>Homemade cakes, sundaes, and sweet indulgences.</p>
+                </div>
+                <div class="feature-card">
+                    <span class="feature-icon">☕</span>
+                    <h3>Friendly, Welcoming Staff</h3>
+                    <p>We treat every customer like family.</p>
+                </div>
+                <div class="feature-card">
+                    <span class="feature-icon">👨‍👩‍👧</span>
+                    <h3>Family-Friendly Atmosphere</h3>
+                    <p>A warm, relaxed space for everyone.</p>
+                </div>
+                <div class="feature-card">
+                    <span class="feature-icon">📍</span>
+                    <h3>City Centre Location</h3>
+                    <p>Right on Fawcett Street, easy to find.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Customer Reviews -->
+    <section id="reviews" class="reviews">
+        <div class="container">
+            <h2 class="section-title">What Our Customers Say</h2>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">"Fantastic food & lovely atmosphere — always feel at home here!"</p>
+                    <p class="reviewer">— Helen R.</p>
+                </div>
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">"Great portion sizes, friendly service, and excellent prices!"</p>
+                    <p class="reviewer">— Mark T.</p>
+                </div>
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">"The homemade pies are incredible and the cakes are to die for. A proper
+                        Sunderland gem!"</p>
+                    <p class="reviewer">— Lisa J.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Contact & Visit -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Visit Us</h2>
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <h3>Wendy's Place</h3>
+                    <div class="contact-detail">
+                        <span class="detail-icon">📍</span>
+                        <span>58 Fawcett Street, Sunderland, SR1 1SE, UK</span>
+                    </div>
+                    <div class="contact-detail">
+                        <span class="detail-icon">📞</span>
+                        <a href="tel:01915653922">0191 565 3922</a>
+                    </div>
+                    <div class="contact-detail">
+                        <span class="detail-icon">✉️</span>
+                        <a href="mailto:hello@wendysplace.co.uk">hello@wendysplace.co.uk</a>
+                    </div>
+                    <div class="hours">
+                        <h4>Opening Hours</h4>
+                        <div class="hours-row"><span>Monday</span><span>Closed</span></div>
+                        <div class="hours-row"><span>Tue – Fri</span><span>10:00 AM – 3:00 PM</span></div>
+                        <div class="hours-row"><span>Saturday</span><span>10:00 AM – 3:30 PM</span></div>
+                        <div class="hours-row"><span>Sunday</span><span>Closed</span></div>
+                    </div>
+                    <p class="directions-note">Just a 5-minute walk from The Bridges Shopping Centre.</p>
+                </div>
+                <div class="map-card">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2300.5!2d-1.3835!3d54.9050!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2z58+Fawcett+Street+Sunderland!5e0!3m2!1sen!2suk!4v1600000000000"
+                        width="100%" height="100%" style="border:0; border-radius: 14px; min-height: 320px;"
+                        allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                        title="Wendy's Place location">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Call to Action -->
+    <section class="cta">
+        <div class="container">
+            <h2 class="cta-title">Craving Something Delicious?</h2>
+            <p class="cta-subtitle">Visit Wendy's Place today — warm meals & sweet treats await!</p>
+            <a href="https://maps.google.com/?q=58+Fawcett+Street+Sunderland+SR1+1SE" target="_blank"
+                class="btn btn-primary btn-lg">Get Directions</a>
+        </div>
+    </section>
+
+    <!-- 8. Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>Wendy's Place</h3>
+                    <p>Home-cooked food in Sunderland.</p>
+                </div>
+                <div class="footer-info">
+                    <p>📍 58 Fawcett Street, Sunderland, SR1 1SE</p>
+                    <p>📞 <a href="tel:01915653922">0191 565 3922</a></p>
+                    <p>✉️ <a href="mailto:hello@wendysplace.co.uk">hello@wendysplace.co.uk</a></p>
+                </div>
+                <div class="footer-social">
+                    <a href="https://facebook.com" target="_blank" aria-label="Facebook" class="social-icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Wendy's Place. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
